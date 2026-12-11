@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="150dp"
+    android:viewportWidth="320"
+    android:viewportHeight="150">
+
+    <!-- Nền các khối nhà xanh nhạt -->
+    <path
+        android:fillColor="#EBF0E8"
+        android:pathData="M0,0h320v150h-320z" />
+
+    <!-- Các tuyến đường màu trắng -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M68,0h12v150h-12z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M228,0h12v150h-12z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M0,50h320v12h-320z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M0,110h320v12h-320z" />
+
+    <!-- Đường lộ trình màu xanh đậm -->
+    <path
+        android:pathData="M74,42 L74,116 L234,116 L234,62"
+        android:strokeWidth="4"
+        android:strokeColor="#186744"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Điểm bắt đầu (Bếp - chấm xanh) -->
+    <path
+        android:fillColor="#186744"
+        android:pathData="M74,36 a6,6 0 1,0 0,12 a6,6 0 1,0 0,-12z"
+        android:strokeWidth="2"
+        android:strokeColor="#FFFFFF" />
+
+    <!-- Điểm giao hàng (Khách - chấm cam) -->
+    <path
+        android:fillColor="#D97724"
+        android:pathData="M234,52 a7,7 0 1,0 0,14 a7,7 0 1,0 0,-14z"
+        android:strokeWidth="2"
+        android:strokeColor="#FFFFFF" />
+</vector>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- NutriMeal Admin Theme Colors -->
+    <color name="dark_green">#1B4D3E</color>
+    <color name="accent_green">#2E7D32</color>
+    <color name="soft_green">#E8F5E9</color>
+    <color name="light_green_bg">#F4F7F5</color>
+
+    <!-- Status Colors -->
+    <color name="status_pending">#1976D2</color>
+    <color name="status_delivering">#EF6C00</color>
+    <color name="status_completed">#2E7D32</color>
+
+    <!-- NutriMeal Customer App Colors (Part 1/2) -->
+    <color name="nm_green">#1B4D3E</color>
+    <color name="nm_green_fresh">#2E7D32</color>
+    <color name="nm_mint">#E8F5E9</color>
+    <color name="nm_background">#F4F7F5</color>
+    <color name="nm_white">#FFFFFF</color>
+    <color name="nm_text">#1A1A1A</color>
+    <color name="nm_text_muted">#666666</color>
+    <color name="nm_border">#E0E0E0</color>
+    <color name="nm_error">#C62828</color>
+    <color name="nm_error_bg">#FFEBEE</color>
+    <color name="nm_warning_bg">#FFF3E0</color>
+    <color name="nm_nav_item">#1B4D3E</color>
+    <color name="nm_orange">#EF6C00</color>
+</resources>
