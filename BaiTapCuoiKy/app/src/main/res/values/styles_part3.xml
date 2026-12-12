@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="NM.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/nm_chip_bg</item>
+        <item name="chipStrokeColor">@color/nm_chip_stroke</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="android:textColor">@color/nm_chip_text</item>
+        <item name="android:textSize">11sp</item>
+        <item name="chipCornerRadius">10dp</item>
+        <item name="chipMinHeight">28dp</item>
+        <item name="checkedIconTint">@color/nm_green</item>
+        <item name="checkedIconEnabled">true</item>
+        <item name="chipIconEnabled">false</item>
+    </style>
+    <style name="NM.BottomNav" parent="Widget.Material3.BottomNavigationView">
+        <item name="android:background">@color/nm_white</item>
+        <item name="itemIconTint">@color/nm_nav_item</item>
+        <item name="itemTextColor">@color/nm_nav_item</item>
+        <item name="itemActiveIndicatorStyle">@style/NM.NavIndicator</item>
+        <item name="labelVisibilityMode">labeled</item>
+        <item name="elevation">0dp</item>
+    </style>
+    <style name="NM.NavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@android:color/transparent</item>
+    </style>
+    <style name="NM.Text.SectionRow" parent="NM.Text.Section">
+        <item name="android:textSize">17sp</item>
+    </style>
+</resources>
